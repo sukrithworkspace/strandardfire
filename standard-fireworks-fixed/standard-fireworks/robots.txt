@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /api/
+Allow: /
+
+Sitemap: https://standardfireworks.example/sitemap.xml
